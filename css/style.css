@@ -1,0 +1,212 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Quicksand", "Trebuchet MS", sans-serif;
+    line-height: 1.75;
+    background-color: #f7fbff;
+    color: #1b3652;
+}
+
+/* Barra di navigazione identica in tutte le pagine */
+nav {
+    background-color: #ffffff;
+    border-bottom: 3px solid #f7c948;
+    padding: 14px 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+nav a {
+    color: #1b3652;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 7px 15px;
+    border-radius: 999px;
+    background-color: #e7f3fd;
+}
+
+nav a:hover {
+    background-color: #fff1b8;
+}
+
+/* Intestazione con immagine a destra */
+header {
+    background-color: #e7f3fd;
+    border-bottom: 1px solid #cfe6f8;
+    padding: 32px 20px;
+}
+
+.header-contenuto {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.header-testi {
+    flex: 1;
+    text-align: left;
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #173859;
+    margin-bottom: 8px;
+}
+
+header p.sottotitolo {
+    font-size: 1.05rem;
+    color: #365778;
+    margin-bottom: 10px;
+}
+
+header p.dati-studente {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #517292;
+    margin-bottom: 0;
+}
+
+figure.foto-header {
+    width: 170px;
+    flex-shrink: 0;
+}
+
+figure.foto-header img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 3px solid #ffffff;
+    box-shadow: 0 6px 18px rgba(27, 54, 82, 0.12);
+}
+
+@media (max-width: 680px) {
+    .header-contenuto {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-testi {
+        text-align: center;
+    }
+
+    figure.foto-header {
+        width: 160px;
+    }
+}
+
+/* Contenuto principale */
+main {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 32px 20px 44px;
+}
+
+section {
+    margin-bottom: 34px;
+}
+
+section h2 {
+    font-size: 1.4rem;
+    color: #215f9e;
+    margin-bottom: 16px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #f7c948;
+}
+
+p {
+    margin-bottom: 14px;
+}
+
+/* Riquadro con bordo laterale giallo */
+article {
+    background-color: #ffffff;
+    border: 1px solid #dcecf8;
+    border-left: 4px solid #f7c948;
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin: 20px 0;
+}
+
+article h3 {
+    font-size: 1.1rem;
+    color: #173859;
+    margin-bottom: 8px;
+}
+
+/* Elenco puntato */
+ul.elenco {
+    padding-left: 22px;
+    margin-top: 8px;
+}
+
+ul.elenco li {
+    margin-bottom: 7px;
+}
+
+/* Tabella */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #ffffff;
+    border: 1px solid #dcecf8;
+}
+
+thead {
+    background-color: #62a5dc;
+    color: #ffffff;
+}
+
+th, td {
+    padding: 11px 14px;
+    border: 1px solid #dcecf8;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fffdf4;
+}
+
+/* Link nel testo */
+a {
+    color: #1c5a99;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #113b66;
+}
+
+.nota-pagine {
+    margin-top: 18px;
+}
+
+/* Piè di pagina */
+footer {
+    background-color: #e7f3fd;
+    border-top: 3px solid #f7c948;
+    text-align: center;
+    padding: 22px 20px;
+    color: #3a5b7a;
+    font-size: 0.92rem;
+}
+
+footer p {
+    margin-bottom: 4px;
+}
